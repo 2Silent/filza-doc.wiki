@@ -3,7 +3,9 @@
 (
 
 Prosjekt: Automatisk-backup Python-skript
-![Python Logo](https://www.python.org/community/logos/python-logo.png)
+!
+<img width="367" height="202" alt="image" src="https://github.com/user-attachments/assets/71f8610e-7730-417d-a515-90dab869c3e3" />
+
 
 Dette prosjektet er et enkelt Python-verktøy designet for å ta automatisk sikkerhetskopi av valgte mapper på en lokal server.
 
