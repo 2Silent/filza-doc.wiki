@@ -2,7 +2,7 @@
 
 (
 
-#Prosjekt: Automatisk-backup Python-skript
+.##Prosjekt: Automatisk-backup Python-skript
 !
 <img width="367" height="202" alt="image" src="https://github.com/user-attachments/assets/71f8610e-7730-417d-a515-90dab869c3e3" />
 
